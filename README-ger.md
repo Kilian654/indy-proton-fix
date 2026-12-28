@@ -1,6 +1,8 @@
 # Indiana Jones and the Infernal Machine – Proton-Fix
 
-Für die Steam-Version (App-ID 904540) unter Linux mit Proton.
+[English](README.md) · **Deutsch**
+
+Inoffizieller Fix für die Steam-Version (App-ID 904540) unter Linux mit Proton.
 
 ## Behobene Probleme
 
@@ -15,16 +17,17 @@ Für die Steam-Version (App-ID 904540) unter Linux mit Proton.
 | Datei | Zweck |
 |---|---|
 | `indy-proton-fix.sh` | Skript, das alles automatisch erledigt (Ausgaben auf Englisch) |
-| `ANLEITUNG.md` | diese Anleitung |
-| `KI-PROMPT.md` | Prompt, mit dem eine KI den Fix anleiten oder ausführen kann |
-| `AI-PROMPT.md` | derselbe Prompt auf Englisch |
+| `README.md` | Anleitung auf Englisch |
+| `README-ger.md` | diese Anleitung |
+| `AI-PROMPT-ger.md` | Prompt, mit dem eine KI den Fix anleiten oder ausführen kann |
+| `AI-PROMPT-eng.md` | derselbe Prompt auf Englisch |
 | `resolution-1600x1200.reg` | Registry-Datei für die Spielauflösung |
 
 Spieldateien sind nicht enthalten. Das Skript patcht die `Indy3D.exe` aus deinem eigenen, gekauften Spiel.
 
 ## Installation (automatisch)
 
-1. Spiel und Launcher beenden.
+1. Spiel einmal über Steam starten, damit die Registry-Einträge entstehen. Dann Spiel und Launcher beenden.
 2. Repository herunterladen und im Terminal ausführen:
    ```bash
    cd indy-proton-fix
@@ -139,3 +142,9 @@ Weitere Einstellungen sind nicht nötig: keine Startoptionen, kein virtueller De
 ./indy-proton-fix.sh --restore
 ```
 Oder manuell `Resource/Indy3D.exe.orig` zurück auf `Indy3D.exe` kopieren. Alternativ in Steam „Dateien auf Fehler überprüfen“ ausführen.
+
+## Rechtliches
+
+Dies ist ein inoffizielles Fan-Projekt ohne Verbindung zu Lucasfilm Games, Disney oder Valve. Alle Marken gehören ihren jeweiligen Inhabern. Spieldateien sind nicht enthalten, ein legal gekauftes Spiel wird benötigt.
+
+Die [MIT-Lizenz](LICENSE) gilt nur für das Skript und die Texte in diesem Repository, nicht für das Spiel.

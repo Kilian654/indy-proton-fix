@@ -2,7 +2,7 @@
 
 Unofficial fix for the Steam version (App ID 904540) on Linux with Proton.
 
-[Deutsche Kurzfassung](#deutsch) · [Ausführliche deutsche Anleitung](ANLEITUNG.md)
+**English** · [Deutsch](README-ger.md)
 
 ## What it fixes
 
@@ -52,17 +52,7 @@ This does not reset the game resolution.
 
 ## Patching by hand
 
-The offsets and bytes are listed in [AI-PROMPT.md](AI-PROMPT.md), which you can also paste into an AI assistant to be guided through the fix.
-
-## Deutsch
-
-Der Fix macht den Laden-/Speichern-Dialog wieder mit der Maus bedienbar, behebt das schwarze Bild nach Dialogen und stellt eine passende Auflösung ein.
-
-1. Spiel einmal über Steam starten, dann Spiel und Launcher beenden.
-2. `./indy-proton-fix.sh` ausführen.
-3. Spiel über Steam starten.
-
-Rückgängig machen: `./indy-proton-fix.sh --restore`. Alles Weitere steht in der [Anleitung](ANLEITUNG.md).
+The offsets and bytes are listed in [AI-PROMPT-eng.md](AI-PROMPT-eng.md), which you can also paste into an AI assistant to be guided through the fix.
 
 ## Legal
 
