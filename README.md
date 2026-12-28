@@ -52,7 +52,7 @@ This does not reset the game resolution.
 
 ## Patching by hand
 
-The offsets and bytes are listed in [AI-PROMPT-eng.md](AI-PROMPT-eng.md), which you can also paste into an AI assistant to be guided through the fix. To set only the resolution, import `resolution-1600x1200.reg` into the prefix, for example with Protontricks.
+The offsets and bytes are listed in [AI-PROMPT.md](AI-PROMPT.md), which you can also paste into an AI assistant to be guided through the fix. To set only the resolution, import `resolution-1600x1200.reg` into the prefix, for example with Protontricks.
 
 ## Legal
 
@@ -116,7 +116,7 @@ Die Spielauflösung wird dabei nicht zurückgesetzt.
 
 ## Von Hand patchen
 
-Die Offsets und Bytes stehen in [AI-PROMPT-ger.md](AI-PROMPT-ger.md). Den Text kannst du auch in eine KI kopieren und dich durch den Fix führen lassen. Nur die Auflösung setzt du, indem du `resolution-1600x1200.reg` in das Prefix importierst, z. B. mit Protontricks.
+Die Offsets und Bytes stehen in [AI-PROMPT.md](AI-PROMPT.md#deutsch). Den Text kannst du auch in eine KI kopieren und dich durch den Fix führen lassen. Nur die Auflösung setzt du, indem du `resolution-1600x1200.reg` in das Prefix importierst, z. B. mit Protontricks.
 
 ## Rechtliches
 
