@@ -1,8 +1,8 @@
+[Deutsche Version unten / German version below](#deutsch)
+
 # Proton fix for Indiana Jones and the Infernal Machine
 
 Unofficial fix for the Steam version (App ID 904540) on Linux with Proton.
-
-**English** · [Deutsch](#deutsch)
 
 ## What it fixes
 
